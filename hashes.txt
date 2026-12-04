@@ -1,0 +1,7 @@
+SHA-256 of entry.txt (981 characters, 997 bytes), two independent runs of main.py:
+
+run 1: a0ab6cda795a2a3a1acc8989a069169eeb38988cb468e9c776446949456d30ec
+run 2: a0ab6cda795a2a3a1acc8989a069169eeb38988cb468e9c776446949456d30ec
+
+Both runs byte-identical. /output/entry.txt written by the same run has the
+same hash. Character count 981 is inside the bounty's 1–1000 character limit.
